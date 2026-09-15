@@ -762,6 +762,10 @@ table td {
   }
 }
 
+.beian {
+  margin-top: 0.5rem;
+}
+
 .beian a {
   font-size: 88%;
   color: var(--ifm-footer-link-color);
